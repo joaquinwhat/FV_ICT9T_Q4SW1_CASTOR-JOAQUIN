@@ -12,13 +12,38 @@
 
 <div class="container text-center">
     <h1>Log in</h1>
+
+    <p>Enter username and password</p>
 <form>
         <label>Enter username</label>
            <input type="text" id="username" class="form-control">
+
         <label>Enter Password:</label>
            <input type="password" id="num2" class="form-control">
-        <button type="Submit" class="btn btn-success" onmouseover="plus()"> Calculate </button>
+
+        <button type="button" class="btn btn-success" onclick="login()">Login</button>
+
+        <br>
+
+        <details class="ontoggle">
+            <summary>Instructions</summary>
+            <p id="instructions"></p>
+        </details>
+
+
     </form>
+
+
+
+
+    <script>
+        document.getElementById('instructions').innerHTML= "Enter your username and password";
+    </script>
+
+
+
+
+
 </div>
     
 </body>
